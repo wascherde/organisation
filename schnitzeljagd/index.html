@@ -689,7 +689,7 @@ window.schnitzeljagdStarten = function () {
 
   // ---------- Einmessen: direkt zu GitHub hochladen ----------
   // Schreibt schnitzeljagd/peilungen.json im Repo. Der Schlüssel bleibt nur auf diesem Gerät.
-  const GH = { repo: "sadw4223/Formulare", pfad: "schnitzeljagd/peilungen.json", zweig: "main" };
+  const GH = { repo: "wascherde/organisation", pfad: "schnitzeljagd/peilungen.json", zweig: "main" };
   const GH_SCHLUESSEL = "schnitzeljagd-github";
   const ghSchluessel = () => { try { return localStorage.getItem(GH_SCHLUESSEL) || ""; } catch (e) { return ""; } };
   const ghKopf = t => ({ Authorization: "Bearer " + t, Accept: "application/vnd.github+json" });
